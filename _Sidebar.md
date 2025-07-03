@@ -6,4 +6,4 @@
 
 # Extra
 
-* Register custom action
+* [Register custom action](https://github.com/ProjectUnified/UniDialog/wiki/Register-custom-action)
