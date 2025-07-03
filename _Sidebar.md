@@ -1,6 +1,6 @@
 # Implementation
 
-* PacketEvents
+* [PacketEvents](https://github.com/ProjectUnified/UniDialog/wiki/PacketEvents)
 * SpigotMC _soon_
 * PaperMC _soon_
 
