@@ -1,7 +1,7 @@
 # Implementation
 
 * [PacketEvents](https://github.com/ProjectUnified/UniDialog/wiki/PacketEvents)
-* SpigotMC _soon_
+* [SpigotMC](https://github.com/ProjectUnified/UniDialog/wiki/SpigotMC)
 * PaperMC _soon_
 
 # Extra
