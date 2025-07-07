@@ -2,7 +2,7 @@
 
 * [PacketEvents](https://github.com/ProjectUnified/UniDialog/wiki/PacketEvents)
 * [SpigotMC](https://github.com/ProjectUnified/UniDialog/wiki/SpigotMC)
-* PaperMC _soon_
+* [PaperMC](https://github.com/ProjectUnified/UniDialog/wiki/PaperMC)
 
 # Extra
 
