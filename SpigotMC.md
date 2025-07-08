@@ -54,3 +54,7 @@ DialogOpener dialogOpener = dialogManager.createConfirmationDialog()
 UUID playerUUID;
 dialogOpener.open(playerUUID);
 ```
+
+# Known limitation
+
+- ItemBody is not supported
