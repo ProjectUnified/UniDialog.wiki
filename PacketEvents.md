@@ -84,3 +84,7 @@ DialogOpener dialogOpener = dialogManager.createConfirmationDialog()
 UUID playerUUID;
 dialogOpener.open(playerUUID);
 ```
+
+# Known limitation
+
+- ItemBody only display the material of the item and not its components
