@@ -54,7 +54,3 @@ DialogOpener dialogOpener = dialogManager.createConfirmationDialog()
 UUID playerUUID;
 dialogOpener.open(playerUUID);
 ```
-
-# Known limitation
-
-- `clearDialog` is not supported
